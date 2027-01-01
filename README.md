@@ -4,7 +4,7 @@ A responsive portfolio highlighting my background in cloud technology and inform
 
 ## Live site
 
-[portfolio-kohl-xi-48.vercel.app](https://portfolio-kohl-xi-48.vercel.app/)
+[deepparmar-port.vercel.app](https://deepparmar-port.vercel.app/)
 
 ## Built with
 
