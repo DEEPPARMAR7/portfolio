@@ -10,7 +10,7 @@ import {
   FaLinkedin,
   FaEnvelope
 } from 'react-icons/fa';
-import fullPhoto from '../assets/deep-parmar-full.jpeg';
+import heroPhoto from '../assets/deep-parmar-illustrated-city.jpeg';
 import portraitPhoto from '../assets/deep-parmar-portrait.jpeg';
 
 const Hero = () => {
@@ -108,9 +108,9 @@ const Hero = () => {
         >
           <div className="personal-portrait-card">
             <img
-              className="personal-full-photo"
-              src={fullPhoto}
-              alt="Deep Parmar standing outdoors in a light shirt and dark trousers."
+              className="personal-hero-photo"
+              src={heroPhoto}
+              alt="Illustrated portrait of Deep Parmar overlooking a city at sunset."
             />
           </div>
           <div className="personal-photo-caption">
